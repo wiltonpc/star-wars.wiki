@@ -1,1 +1,1 @@
-Version Sistem
+Card Game Star Wars version 1.0
